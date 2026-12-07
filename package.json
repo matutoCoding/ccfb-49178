@@ -1,0 +1,24 @@
+{
+  "name": "intertidal-survey-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "海洋站潮间带贝类资源调查规划与采样系统 (TypeScript + three.js + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "verify": "tsx scripts/verify-core.ts"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/three": "0.180.0",
+    "puppeteer-core": "^24.43.1",
+    "tsx": "^4.20.3",
+    "typescript": "~5.9.2",
+    "vite": "^6.3.5"
+  }
+}
